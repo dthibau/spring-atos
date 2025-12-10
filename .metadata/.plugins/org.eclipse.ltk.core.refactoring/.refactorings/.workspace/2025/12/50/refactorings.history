@@ -1,3 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<session version="1.0">&#x0A;<refactoring comment="Delete 2 resources" deleteContents="false" description="Delete 2 resources" element1="/demo" element2="/demo-maven" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="2" stamp="1765271020426"/>&#x0A;<refactoring comment="Delete 2 resources" deleteContents="false" description="Delete 2 resources" element1="/TP1" element2="/tp1_ConfXML" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="2" stamp="1765271047156"/>
-</session>

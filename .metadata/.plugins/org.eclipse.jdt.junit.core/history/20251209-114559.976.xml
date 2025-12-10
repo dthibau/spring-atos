@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?><testrun name="Rerun testingCascading()" project="members-documents" tests="1" started="1" failures="0" errors="0" ignored="0">
-  <testsuite name="org.formation.repository.MemberRepositoryTest" time="51.595" displayname="MemberRepositoryTest" uniqueid="[engine:junit-jupiter]/[class:org.formation.repository.MemberRepositoryTest]">
-    <testcase name="testingCascading" classname="org.formation.repository.MemberRepositoryTest" time="51.595" displayname="testingCascading()" uniqueid="[engine:junit-jupiter]/[class:org.formation.repository.MemberRepositoryTest]/[method:testingCascading()]"/>
-  </testsuite>
-</testrun>

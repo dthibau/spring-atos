@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?><testrun name="MemberRepositoryTest" project="members-documents" tests="4" started="4" failures="0" errors="0" ignored="0">
-  <testsuite name="org.formation.repository.MemberRepositoryTest" time="0.896" displayname="MemberRepositoryTest" uniqueid="[engine:junit-jupiter]/[class:org.formation.repository.MemberRepositoryTest]">
-    <testcase name="testByEmailNotIgnoringCase" classname="org.formation.repository.MemberRepositoryTest" time="0.649" displayname="testByEmailNotIgnoringCase()" uniqueid="[engine:junit-jupiter]/[class:org.formation.repository.MemberRepositoryTest]/[method:testByEmailNotIgnoringCase()]"/>
-    <testcase name="testingCascading" classname="org.formation.repository.MemberRepositoryTest" time="0.163" displayname="testingCascading()" uniqueid="[engine:junit-jupiter]/[class:org.formation.repository.MemberRepositoryTest]/[method:testingCascading()]"/>
-    <testcase name="testByFirstOrLastName" classname="org.formation.repository.MemberRepositoryTest" time="0.029" displayname="testByFirstOrLastName()" uniqueid="[engine:junit-jupiter]/[class:org.formation.repository.MemberRepositoryTest]/[method:testByFirstOrLastName()]"/>
-    <testcase name="testingFullLoad" classname="org.formation.repository.MemberRepositoryTest" time="0.051" displayname="testingFullLoad()" uniqueid="[engine:junit-jupiter]/[class:org.formation.repository.MemberRepositoryTest]/[method:testingFullLoad()]"/>
-  </testsuite>
-</testrun>
