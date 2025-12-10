@@ -1,0 +1,31 @@
+package org.formation.web;
+
+import java.util.List;
+
+import org.formation.model.Member;
+import org.formation.model.MemberRepository;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.bind.annotation.RestController;
+
+import lombok.RequiredArgsConstructor;
+
+@RestController
+@RequestMapping("/api/members")
+@RequiredArgsConstructor
+public class MemberResource {
+
+	private final MemberRepository memberRepository;
+	
+	
+	@GetMapping 
+	List<Member> findMembers(@RequestParam(required = false) String q) {
+		return q != null && !q.isBlank() 
+				? memberRepository.findByNomContainsOrPrenomContainsAllIgnoreCase(q, q)
+				: memberRepository.findAll();
+	}
+	
+	
+	
+}

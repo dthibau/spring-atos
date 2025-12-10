@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<dirs>
+    <entry loc="/home/dthibau/.sdkman/candidates/java/22.3.r17-nik" stamp="1666779088000"/>
+    <entry loc="/home/dthibau/Formations/Spring/MyWork/sts-4.32.2.RELEASE/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_21.0.9.v20251105-0741" stamp="1762714078000"/>
+    <entry loc="/usr/lib/jvm/java-14-oracle" stamp="1595498764650"/>
+    <entry loc="/usr/lib/jvm/java-17-openjdk-amd64" stamp="1764750279278"/>
+    <entry loc="/home/dthibau/.sdkman/candidates/java/21.0.2-open" stamp="1742314847000"/>
+    <entry loc="/home/dthibau/Formations/Spring/MyWork/sts-4.32.2.RELEASE/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_21.0.9.v20251105-0741/jre" stamp="1762714078000"/>
+    <entry loc="/usr/lib/jvm/java-8-openjdk-amd64" stamp="1764750412765"/>
+    <entry loc="/usr/lib/jvm/java-21-openjdk-amd64" stamp="1764750406992"/>
+    <entry loc="/usr/lib/jvm/java-11-openjdk-amd64" stamp="1764922559950"/>
+</dirs>
